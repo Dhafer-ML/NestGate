@@ -1,0 +1,6 @@
+{
+  "time": "2026-12-30T15:12:29",
+  "protocol_code_sha256": "9730d08a49560b97990eb157f5e5226e7f54bb88fb816008094b125a3e88c679",
+  "current_code_sha256": "6a421d33cc61a60692348873fa60e0c346a10ee143d393ccf5e8b42f2f5e0fe3",
+  "reason": "Test-input conversion fixed after OOF/validation: the first version did not reproduce 3 of 274 validation inputs (V21 used cv2 IMREAD_GRAYSCALE). Model, thresholds, gate and selection unchanged."
+}

@@ -1,0 +1,11 @@
+# Verification mode of the notebook (no GPU needed)
+numpy>=1.24
+pandas>=2.0
+pillow>=10.0
+scipy>=1.10
+matplotlib>=3.7
+opencv-python>=4.8
+# Training, prediction and architecture measurement (nnunet-parotid environment)
+# torch with CUDA (tested: RTX 3080, 10 GB)
+# nnunetv2==2.5.1
+# psutil>=5.9

@@ -1,0 +1,37 @@
+{
+  "name": "PG24 final",
+  "created": "2026-12-30T14:47:24",
+  "candidates": {
+    "A": "PG23A, 5 folds",
+    "T": "PG23T (Tversky), 5 folds",
+    "E": "mean of A and T probabilities, 10 models"
+  },
+  "tau": 0.3,
+  "gate": {
+    "rule": "presence score >= lambda, lambda = ceil((n+1)(1-alpha))-th smallest OOF tumour-free slice score of the SAME candidate",
+    "alpha": 0.1,
+    "comparison": ">="
+  },
+  "primary": "patient-level Dice after gate, mean over patients (all patients)",
+  "selection": "highest OOF primary endpoint; benign patient-level Dice may not be more than 0.01 below A; differences < 0.002 are ties and the simpler candidate wins (A, then T, then E)",
+  "secondary": [
+    "slice-averaged Dice (PG23 metric)",
+    "benign and malignant separately",
+    "patient recall",
+    "pooled precision",
+    "false-alarm rate on tumour-free slices",
+    "detection"
+  ],
+  "validation": "frozen candidate, unchanged, 25 patients (used before in V21 diagnosis: not external)",
+  "test": "frozen candidate, unchanged, 24 patients, evaluated once; TEST_LOCK.json prevents a second run",
+  "note": "No retraining, no new thresholds after OOF, masks unchanged.",
+  "inputs": {
+    "masks": "51b5ba24fc920f8028f4f851448c33a11845a73f3df983fa62ad8920683f2ccc",
+    "manifest": "f69fdf38e993a5b87fc4a0fdd9fbc48f961918a8dcb5d76e4a7ca708758d06fd",
+    "train": "dcdb87e06e1681b7e1ffaeaa6a9f4d30fd83610dd9a654fdd9190e8c6509ce49",
+    "nnUNetPlans.json": "cc476818cc0abb982a6dff641f18acab12a15085d1ab4265992a47f402e57406",
+    "splits_final.json": "e2a6a0ecc9566faa84a68de0108e4e658a16158507a464dcc1399a082f1cc42b",
+    "dataset.json": "b0e758328d20418fb380c7d97613497f086f16d243f34ab7b6138e531742a110"
+  },
+  "code_sha256": "9730d08a49560b97990eb157f5e5226e7f54bb88fb816008094b125a3e88c679"
+}

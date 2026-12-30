@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below (manuscript under review)."
+title: "NestGate: Anatomy-Nested Region Learning With Calibrated Tumour-Presence Gating for Leakage-Safe Parotid Tumour Segmentation on MRI"
+authors:
+  - family-names: Honi
+    given-names: Dhafer G.
+    orcid: "https://orcid.org/0000-0002-2052-013X"
+    affiliation: "Doctoral School of Informatics, University of Debrecen"
+  - family-names: Alswaiti
+    given-names: Yousef
+    affiliation: "School and Hospital of Stomatology, China Medical University"
+  - family-names: Szathmary
+    given-names: Laszlo
+    orcid: "https://orcid.org/0000-0001-6593-4945"
+    affiliation: "Department of IT, University of Debrecen"
+date-released: 2026-12-30
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Dhafer-ML/NestGate"
+keywords: [parotid gland tumour, MRI segmentation, nnU-Net, conformal calibration, false positives, data leakage]

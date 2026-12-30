@@ -1,0 +1,66 @@
+{
+  "model": "A",
+  "tau": 0.3,
+  "presence_threshold": 0.9618005156517029,
+  "rank_one_based": 202,
+  "comparison": ">=",
+  "negative_slices": 223,
+  "selection": {
+    "eligible": [
+      "A",
+      "T",
+      "E"
+    ],
+    "best": 0.8183469659967277,
+    "tied": [
+      "A",
+      "T"
+    ]
+  },
+  "oof": {
+    "all": {
+      "model": "A",
+      "group": "all",
+      "patients": 112,
+      "patient_dice": 0.8183469659967277,
+      "patient_dice_median": 0.8821089366874,
+      "slice_dice": 0.7794251760764751,
+      "recall": 0.8148433470339158,
+      "precision": 0.8986884623933342,
+      "alarms": 22,
+      "negatives": 223,
+      "alarm_rate": 0.09865470852017937,
+      "detected": 110
+    },
+    "benign": {
+      "model": "A",
+      "group": "benign",
+      "patients": 97,
+      "patient_dice": 0.8283420732170921,
+      "patient_dice_median": 0.8840487411370102,
+      "slice_dice": 0.7947302692930104,
+      "recall": 0.8387405415165831,
+      "precision": 0.8953582254495042,
+      "alarms": 13,
+      "negatives": 152,
+      "alarm_rate": 0.08552631578947369,
+      "detected": 95
+    },
+    "malignant": {
+      "model": "A",
+      "group": "malignant",
+      "patients": 15,
+      "patient_dice": 0.753711939305039,
+      "patient_dice_median": 0.7879914282522369,
+      "slice_dice": 0.6804522399428803,
+      "recall": 0.6603081560460008,
+      "precision": 0.9191041240943711,
+      "alarms": 9,
+      "negatives": 71,
+      "alarm_rate": 0.1267605633802817,
+      "detected": 15
+    }
+  },
+  "protocol_sha256": "a03545afd779eae0f817767a800413b3b641c5e89d5631c1cf723395a78ef1d1",
+  "frozen": "2026-12-30T14:54:17"
+}
